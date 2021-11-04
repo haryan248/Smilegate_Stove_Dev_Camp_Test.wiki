@@ -8,5 +8,5 @@
 
 ## 📌API 명세서
 
-- [게시물(post)]()
-- [댓글(comment)]()
+- [게시물(post)](https://github.com/haryan248/Smilegate_Stove_Dev_Camp_Test/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC-API-%EB%AC%B8%EC%84%9C)
+- [댓글(comment)](https://github.com/haryan248/Smilegate_Stove_Dev_Camp_Test/wiki/%EB%8C%93%EA%B8%80-API)
