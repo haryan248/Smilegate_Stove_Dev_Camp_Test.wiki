@@ -133,7 +133,7 @@
 
 -   **Method:**
 
-    `POST`
+    `PUT`
 
 -   **URL Params**
 
