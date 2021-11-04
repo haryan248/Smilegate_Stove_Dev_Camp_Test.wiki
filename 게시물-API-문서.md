@@ -112,10 +112,10 @@
 
 -   **Data Params**
 
-    userId : String,
-    title : String,
-    description : String,
-    contentId : String,
+    - userId : String,
+    - title : String,
+    - description : String,
+    - contentId : String,
 
 -   **Success Response:**
 
@@ -145,9 +145,9 @@
 
 -   **Data Params**
 
-    title : String,
-    description : String,
-    blogContentId : String,
+    - title : String,
+    - description : String,
+    - blogContentId : String,
 
 -   **Success Response:**
 
